@@ -51,18 +51,6 @@ kotlin {
                 implementation(libs.kotlinx.coroutines.swing)
             }
         }
-
-        val commonTest by getting {
-            dependencies {
-                implementation(libs.kotlin.test)
-            }
-        }
-
-        val desktopTest by getting {
-            dependencies {
-                implementation(libs.kotlin.test)
-            }
-        }
     }
 }
 

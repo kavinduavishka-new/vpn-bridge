@@ -1,4 +1,5 @@
 .gradle/
+.kotlin/
 **/build/
 local.properties
 .idea/
@@ -11,3 +12,4 @@ dist/*.exe
 dist/*.msi
 dist/*.apk
 dist/*.zip
+dist/HOW_TO_USE.txt

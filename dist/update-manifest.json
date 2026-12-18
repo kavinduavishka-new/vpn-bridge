@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "notes": "Separated Built-in V2Ray + Hotspot and Local VPN + Hotspot into independent buttons, added Hotspot Settings shortcut, and enabled automatic online update checks.",
+  "androidApkUrl": "https://example.com/releases/VpnBridge-Android.apk",
+  "windowsExeUrl": "https://example.com/releases/VpnBridge-1.2.0-Windows-Setup.exe",
+  "releasePageUrl": "https://example.com/releases/v1.2.0"
+}

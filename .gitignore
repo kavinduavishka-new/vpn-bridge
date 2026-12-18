@@ -1,0 +1,13 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+_tmp_downloads/
+_tools_tmp/
+# Large release installers belong on GitHub Releases rather than git history:
+dist/*.exe
+dist/*.msi
+dist/*.apk
+dist/*.zip

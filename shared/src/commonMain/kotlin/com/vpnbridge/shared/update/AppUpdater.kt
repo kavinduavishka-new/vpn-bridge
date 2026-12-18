@@ -8,9 +8,9 @@ object AppBuildInfo {
 
     // Built-in official release endpoints checked automatically online (no user URL input needed)
     const val OFFICIAL_UPDATE_URL =
-        "https://api.github.com/repos/kavindu/vpn-bridge/releases/latest"
+        "https://api.github.com/repos/kavinduavishka-new/vpn-bridge/releases/latest"
     const val FALLBACK_MANIFEST_URL =
-        "https://raw.githubusercontent.com/kavindu/vpn-bridge/main/dist/update-manifest.json"
+        "https://raw.githubusercontent.com/kavinduavishka-new/vpn-bridge/main/dist/update-manifest.json"
 
     val releaseHistory: List<ReleaseNote> = listOf(
         ReleaseNote(

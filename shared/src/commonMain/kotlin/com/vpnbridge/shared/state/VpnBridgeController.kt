@@ -494,7 +494,7 @@ class VpnBridgeController(
                 val msg = when {
                     silent -> "Auto-update enabled (v${AppBuildInfo.VERSION_NAME})"
                     rawErr.contains("404") ->
-                        "No online release published yet (publish a release on kavindu/vpn-bridge to enable online OTA updates)."
+                        "No online release published yet (publish a release on kavinduavishka-new/vpn-bridge to enable online OTA updates)."
                     else -> "Online update check unavailable ($rawErr)."
                 }
                 _uiState.update { it.copy(isCheckingUpdate = false, updateStatusMessage = msg) }
